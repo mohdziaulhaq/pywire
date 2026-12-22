@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:52:32.863272+00:00",
+ "generated": "2026-12-22T18:51:40.419963+00:00",
  "topics": {
   "python": "Python",
   "web": "Web & APIs",
@@ -175,16 +175,16 @@
  ],
  "releases": [
   {
+   "package": "anthropic",
+   "version": "2.25.0",
+   "url": "https://pypi.org/project/anthropic/",
+   "published": "2026-12-22T18:33:59+00:00"
+  },
+  {
    "package": "fastmcp",
    "version": "4.2.11",
    "url": "https://pypi.org/project/fastmcp/",
    "published": "2026-12-22T05:11:42+00:00"
-  },
-  {
-   "package": "anthropic",
-   "version": "2.24.0",
-   "url": "https://pypi.org/project/anthropic/",
-   "published": "2026-12-21T19:32:26+00:00"
   },
   {
    "package": "fastapi",

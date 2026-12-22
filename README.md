@@ -1,6 +1,6 @@
 # PyWire
 
-A news wire for Python and AI: core Python, web, data, ML, LLMs and agents, MCP, security, and community. It is laid out like a newspaper front page: a top story, a "Live Wire" list of the newest headlines, a PyPI "Release Radar", sections per topic, search, and three themes (Broadsheet, Terminal, Minimal). Broadsheet and Minimal have a dark mode that follows your device setting; the moon/sun button overrides it.
+A news wire for Python and AI: core Python, web, data, ML, LLMs and agents, MCP, security, and community. It is laid out like a newspaper front page: a top story, a "Live Wire" list of the newest headlines, a PyPI "Release Radar", sections per topic, search, and four themes (Desktop, Broadsheet, Terminal, Minimal). Desktop, the default, lays the page out as retro desktop windows. Desktop, Broadsheet and Minimal have a dark mode that follows your device setting; the moon/sun button overrides it.
 
 ## How it works
 - `sources.py`: the RSS/Atom feeds, the default topic for each feed, and the packages tracked in the Release Radar.
