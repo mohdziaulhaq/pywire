@@ -37,6 +37,23 @@
     b.addEventListener("click", () => { setTheme(b.dataset.setTheme); $(".themes").open = false; }));
   setTheme(document.documentElement.dataset.skin);
 
+  // ---- light / dark mode (follows the device until the reader picks one)
+  const modeBtn = $("#mode");
+  function setMode(m, remember) {
+    document.documentElement.dataset.mode = m;
+    modeBtn.setAttribute("aria-label", m === "dark" ? "Switch to light mode" : "Switch to dark mode");
+    modeBtn.title = modeBtn.getAttribute("aria-label");
+    if (remember) try { localStorage.setItem("pywire-mode", m); } catch (e) {}
+  }
+  setMode(document.documentElement.dataset.mode, false);
+  modeBtn.addEventListener("click", () =>
+    setMode(document.documentElement.dataset.mode === "dark" ? "light" : "dark", true));
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+    let saved = null;
+    try { saved = localStorage.getItem("pywire-mode"); } catch (err) {}
+    if (!saved) setMode(e.matches ? "dark" : "light", false);
+  });
+
   $("#today").textContent = new Date().toLocaleDateString("en-US",
     { weekday: "long", year: "numeric", month: "long", day: "numeric" });
 

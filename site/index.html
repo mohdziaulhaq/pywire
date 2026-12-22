@@ -8,7 +8,15 @@
 <meta name="description" content="The Python & AI news wire: Python, web, data, ML, LLMs, agents and MCP, collected from the sources that matter.">
 <link rel="alternate" type="application/rss+xml" title="PyWire" href="rss.xml">
 <link rel="stylesheet" href="style.css">
-<script>try{var t=new URLSearchParams(location.search).get("theme");if(t)localStorage.setItem("pywire-theme",t);document.documentElement.dataset.skin=t||localStorage.getItem("pywire-theme")||"broadsheet"}catch(e){}</script>
+<meta name="color-scheme" content="light dark">
+<script>
+(function(){
+  var d=document.documentElement,q=new URLSearchParams(location.search),t=q.get("theme"),m=q.get("mode");
+  try{if(t)localStorage.setItem("pywire-theme",t);if(m)localStorage.setItem("pywire-mode",m);t=t||localStorage.getItem("pywire-theme");m=m||localStorage.getItem("pywire-mode")}catch(e){}
+  d.dataset.skin=t||"broadsheet";
+  d.dataset.mode=m||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+})();
+</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to stories</a>
@@ -19,6 +27,10 @@
     <div class="utility">
       <a href="data/articles.json">JSON API</a>
       <a href="rss.xml">RSS</a>
+      <button class="mode" id="mode" type="button" aria-label="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
       <details class="themes">
         <summary>Themes</summary>
         <div class="theme-menu" role="menu">
